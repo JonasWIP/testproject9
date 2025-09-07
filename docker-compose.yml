@@ -1,0 +1,19 @@
+version: "3.9"
+services:
+  app:
+    build: .
+    ports:
+      - "5127:5000"
+    environment:
+      - PORT=5000
+      - FLASK_ENV=development
+    volumes:
+      - .:/app
+    networks:
+      - default
+    labels:
+      - "nginx.host_port=5127"
+      - "nginx.container_port=5000"
+networks:
+  default:
+    driver: bridge

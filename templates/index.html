@@ -1,0 +1,30 @@
+{{% extends "base.html" %}}
+
+{{% block content %}}
+<h1>🐍 {{ project_name|title }}</h1>
+<p>Welcome to your Python Flask application!</p>
+<div class="status">✅ Flask Server Running</div>
+
+<div class="info">
+    <h3>📊 Project Information</h3>
+    <p><strong>Framework:</strong> Python Flask</p>
+    <p><strong>Container Port:</strong> 5000</p>
+    <p><strong>Current Time:</strong> {{ current_time }}</p>
+    <p><strong>Status:</strong> Ready for development</p>
+</div>
+
+<div style="margin-top: 2rem;">
+    <a href="/api/status" class="btn">📡 API Status</a>
+    <a href="/health" class="btn">💚 Health Check</a>
+</div>
+
+<div class="info" style="margin-top: 2rem;">
+    <h3>🚀 Next Steps</h3>
+    <ul style="text-align: left; margin-left: 1rem;">
+        <li>Edit <code>app.py</code> to add your routes</li>
+        <li>Modify templates in <code>templates/</code></li>
+        <li>Add dependencies to <code>requirements.txt</code></li>
+        <li>Configure environment variables</li>
+    </ul>
+</div>
+{{% endblock %}}
